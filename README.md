@@ -1,20 +1,60 @@
-<<<<<<< HEAD
-# React + Vite
+-> PasteApp
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **Code and Notes Management Application** built with React that helps developers and students create, store, organize, and manage their code snippets and notes efficiently.
 
-Currently, two official plugins are available:
+PasteApp provides a clean developer-friendly interface with useful productivity features like searching, editing, favoriting, pinning, copying, and downloading saved content.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+###  Paste Management
+- Create and save code snippets or notes
+- Edit existing pastes
+- Delete unwanted content
+- View detailed paste information
+- Persistent data storage using LocalStorage
 
-## Expanding the ESLint configuration
+###  Productivity Tools
+- Instant search functionality
+- Copy code with one click
+- Download saved snippets as text files
+- Word and character counter
+- Quick access to frequently used notes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# PasteApp
->>>>>>> 9bf259a2eb8bf35789a2e6289998bae013738f2a
+###  Organization
+- Add tags to categorize content
+- Mark important pastes as favorites
+- Pin important snippets
+- Sort and manage saved content
+
+###  User Experience
+- Modern responsive UI
+- Developer-focused dark theme
+- Smooth animations
+- Interactive notifications
+
+---
+
+##  Tech Stack
+
+**Frontend**
+- React.js
+- JavaScript (ES6+)
+- React Router
+
+**Styling**
+- CSS
+- Modern UI principles
+
+**Tools & Libraries**
+- React Icons
+- Framer Motion
+- React Hot Toast
+
+**Storage**
+- Browser LocalStorage
+
+---
+
+##  Project Structure
